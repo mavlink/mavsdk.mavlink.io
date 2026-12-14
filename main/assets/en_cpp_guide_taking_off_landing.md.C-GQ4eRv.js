@@ -2,7 +2,7 @@ import{_ as i,o as a,c as t,ag as n}from"./chunks/framework.CHTsTv39.js";const c
 <span class="line"><span>Mavsdk mavsdk{Mavsdk::Configuration{Mavsdk::ComponentType::GroundStation}};</span></span>
 <span class="line"><span>ConnectionResult conn_result = mavsdk.add_udp_connection();</span></span>
 <span class="line"><span>// Wait for the system to connect via heartbeat</span></span>
-<span class="line"><span>while (mavsdk.system().size() == 0) {</span></span>
+<span class="line"><span>while (mavsdk.systems().size() == 0) {</span></span>
 <span class="line"><span>   sleep_for(seconds(1));</span></span>
 <span class="line"><span>}</span></span>
 <span class="line"><span>// System got discovered.</span></span>
